@@ -1,0 +1,419 @@
+/*Base styles */
+body { /* Sets up the entire page foundation */
+    margin: 0; 
+    font-family: Arial, sans-serif;
+    background-color: #D9D7D7;
+}
+
+header { /* Creates the blue navigation bar at the top */
+    background-color: #3a86ff;
+    height: 179px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.logo-container { /* Groups the logo and site title together */
+    display: flex;
+    align-items: center;
+}
+
+.logo-img { /* Styles and positions the logo */
+    height: 150px;
+    width: auto;
+    margin-right: -50px;
+}
+
+.site-title { /* Styles the website name text */
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: -10px;
+}
+
+nav { /* Contains the navigation buttons */
+    display: flex;
+}
+
+nav a { /* Styles the individual navigation buttons */
+    color: black; 
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #e0e0e0;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover { /* Adds hover effect to navigation buttons */
+    background-color: #c0c0c0;
+    text-decoration: none;
+}
+
+
+
+/* Layout elements */
+.divider { /* Creates the horizontal line with spacing */
+    margin: 60px 0;
+    border-top: 2px solid #000000;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+
+/* Homepage styles */
+.intro-section { /* Contains the welcome text and image side-by-side */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro-text { /* Styles the left side text area */
+    width: 875px;
+    padding-right: 40px;
+}
+
+.intro-text p { /* Formats the paragraph text */
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.intro-image { /* Contains the right side image */
+    width: 450px;
+}
+
+.intro-image img { /* Styles the image */
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.featured-section { /* Holds the yellow buttons and featured image */
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+.featured-buttons { /* Contains the two yellow buttons stacked */
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    width: 45%;
+}
+
+.yellow-button { /* Styles the yellow content boxes */
+    background-color: #ebe269;
+    padding: 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.yellow-button:hover { /* Adds hover animation to yellow boxes */
+    transform: translateY(-3px);
+}
+
+.yellow-button h3 { /* Styles titles inside yellow boxes */
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.yellow-button p { /* Styles text inside yellow boxes */
+    margin: 0;
+    color: #333;
+}
+
+.featured-image { /* Contains the right side featured image */
+    width: 55%;
+    display: flex;
+}
+
+.featured-image img { /* Styles the featured image */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+
+
+/* Workout page styles */
+.filter-hero { /* Full-width section with background image */
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    margin-top: 40px;
+}
+
+.filter-background { /* Contains the background image */
+    width: 100%;
+    height: 100%;
+}
+
+.filter-background img { /* Styles and darkens the background image */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+.filter-grid { /* Positions the 2x3 grid of orange buttons */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 140px);
+    gap: 15px;
+}
+
+.orange-square { /* Styles the individual filter buttons */
+    background-color: #EBB755;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 5px;
+    text-align: center;
+    width: 130px;
+    height: 100px;
+}
+
+.orange-square:hover { /* Adds hover effect to filter buttons */
+    transform: scale(1.05);
+    background-color: #ff8c00;
+}
+
+.orange-square span { /* Styles text inside orange buttons */
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 14px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+    line-height: 1.2;
+}
+
+.popular-workouts { /* Contains the workout content section */
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.popular-workouts h2 { /* Styles the title */
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.workout-container { /* Holds the workout details and exercise list */
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+.workout-content { /* Contains the yellow button and description */
+    flex: 1;
+}
+
+.workout-description { /* Styles the workout explanation box */
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #ff9e00;
+}
+
+.exercise-list { /* Styles the right-side exercise list box */
+    background-color: #e9ecef;
+    padding: 25px;
+    border-radius: 10px;
+    min-width: 250px;
+}
+
+.exercise-list h4 { /* Styles "Exercises:" heading */
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.exercise-list ul { /* Styles the unordered list */
+    margin: 0;
+    padding-left: 20px;
+}
+
+.exercise-list li { /* Styles individual list items */
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* Specifically target nutrition page images */
+.nutrition-image {
+    width: 300px !important; /* Force override */
+    min-width: 300px !important; /* Also override the min-width */
+}
+
+/* Or even more specific - target images inside nutrition containers */
+.exercise-list.nutrition-image {
+    width: 300px;
+    min-width: 300px;
+}
+
+.nutrition-image img {
+    width: 70%;
+    height: auto;
+    max-width: 200px;
+}
+
+
+
+/* Forum Page */
+.forum-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    gap: 60px;
+    align-items: center;
+}
+
+.login-form {
+    flex: 1;
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.login-form h2 {
+    margin-bottom: 30px;
+    color: #333;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.password-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.password-input {
+    flex: 1;
+}
+
+.forgot-password {
+    color: #3a86ff;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.enter-button {
+    background-color: #ebe269;
+    color: #333;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: transform 0.3s ease;
+}
+
+.enter-button:hover {
+    transform: translateY(-2px);
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #3a86ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+.forum-image {
+    flex: 1;
+}
+
+.forum-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+
+
+/* Footer */
+footer { /* Creates the blue footer bar */
+    background-color: #3a86ff;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+footer p { /* Styles the copyright text */
+    color: white;
+    font-size: 14px;
+    margin: 0;
+}
