@@ -23,35 +23,42 @@
     <main>
         <section class="forum-container">
 
-            <div class="login-form">
-                <h2>Community Forum Login</h2>
-                
-                <div class="form-group">
-                    <label for="username">Username</label>
-                    <input type="text" id="username" placeholder="Enter your username">
+    <div class="login-form">
+        <h2>Community Forum Login</h2>
+        <form id="registration-form" action="#" method="post">
+        
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+        </div>
+        
+        <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-row">
+                <div class="password-input">
+                    <input type="password" id="password" placeholder="Enter your password">
                 </div>
-                
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" placeholder="Enter your email">
-                </div>
-                
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <div class="password-row">
-                        <div class="password-input">
-                            <input type="password" id="password" placeholder="Enter your password">
-                        </div>
-                        <a href="#" class="forgot-password">Forgot password?</a>
-                    </div>
-                </div>
-                
-                <button class="enter-button">Enter</button>
-                
-                <div class="signup-link">
-                    Don't Have an Account? <a href="#">Click Here to Sign Up</a>
-                </div>
+                <a href="#" class="forgot-password">Forgot password?</a>
             </div>
+        </div> <!-- Close the password form-group -->
+
+        <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" placeholder="Confirm your password">
+        </div>
+        
+        <button type="submit" class="enter-button">Enter</button>
+        
+        <div class="signup-link">
+            Don't Have an Account? <a href="#">Click Here to Sign Up</a>
+        </div>
+        </form>
+    </div>
             
 
             <div class="forum-image">
@@ -63,5 +70,44 @@
     <footer>
         <p>&copy; 2025 College Fitness & Wellness Hub</p>
     </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+   const form = document.getElementById("registration-form");
+   const usernameInput = document.getElementById("username");
+   const emailInput = document.getElementById("email");
+   const passwordInput = document.getElementById("password");
+   const confirmPasswordInput = document.getElementById("confirm-password");
+
+   form.addEventListener("submit", function (event) {
+       const errors = [];
+
+       if (usernameInput.value.length < 3) {
+           errors.push("Username must be at least 3 characters long.");
+       }
+
+       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+       if (!emailRegex.test(emailInput.value)) {
+           errors.push("Please enter a valid email address.");
+       }
+
+       if (passwordInput.value.length < 6) {
+           errors.push("Password must be at least 6 characters long.");
+       }
+
+       if (passwordInput.value !== confirmPasswordInput.value) {
+           errors.push("Passwords do not match.");
+       }
+
+       if (errors.length > 0) {
+           event.preventDefault();
+           alert(errors.join("\n"));
+       } else {
+           event.preventDefault(); // Still prevent actual submission
+           alert("Welcome to the forum! (This is a demo - no actual login occurs)");
+           // Here you could redirect or show forum content
+       }
+   });
+});
+</script>
 </body>
 </html>
